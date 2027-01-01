@@ -159,6 +159,9 @@ em{color:var(--purple);font-weight:400}
 .collection-label span{color:var(--print-accent)}
 .photo-link .zoom-icon{background:var(--print-surface);color:var(--print-ink);border:1px solid var(--print-edge)}
 .photo-link:focus-visible,.collection-card:focus-visible{box-shadow:var(--print-lift)}
+/* Pointer dismissal retains logical focus without showing a keyboard-only ring. */
+.photo-link[data-pointer-return]:focus-visible{outline:none}
+.photo-link[data-pointer-return]:focus-visible:not(:hover){box-shadow:var(--print-shadow)}
 @media(hover:hover) and (pointer:fine){
   .photo-link:hover,.collection-card:hover{transform:translateY(-5px) scale(1.018);box-shadow:var(--print-lift);z-index:1}
   .photo-link:active,.collection-card:active{transform:translateY(-1px);box-shadow:var(--print-shadow)}
